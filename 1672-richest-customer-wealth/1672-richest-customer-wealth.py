@@ -1,12 +1,11 @@
 class Solution:
-    def maximumWealth(self, accounts: List[List[int]]) -> int:
+    def maximumWealth(self, accounts: list[list[int]]) -> int:
 
-        r=[]
+        count=0
+
         for i in accounts:
-            sum=0
-            for j in i:
-                sum+=j
-                r.append(sum)
-        return max(r)
-
+            total=sum(i)
+            if total>count:
+                count=total
+        return count 
         
