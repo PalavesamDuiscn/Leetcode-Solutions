@@ -1,4 +1,4 @@
-select  class 
+select class 
 from Courses
 group by class
-having count(Student)>=5
+having count(student)>=5;
