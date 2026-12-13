@@ -1,11 +1,11 @@
 class Solution:
     def largestAltitude(self, gain: list[int]) -> int:
 
-        altitude=0
-        highest=0
+        res=0
+        count=0
 
         for i in gain:
-            altitude+=i
-            highest=max(altitude,highest)
-        return highest
+            count+=i
+            res=max(res,count)
+        return res
         
