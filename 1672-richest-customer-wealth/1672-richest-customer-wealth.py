@@ -1,13 +1,13 @@
 class Solution:
     def maximumWealth(self, accounts: list[list[int]]) -> int:
-        res=[]
+        res=0
 
         for i in accounts:
             count=0
             for j in i:
                 count+=j
-                res.append(count)
-        return max(res)
+                res=max(res,count)
+        return res
 
 
 
