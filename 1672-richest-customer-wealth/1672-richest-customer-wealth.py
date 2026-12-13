@@ -3,13 +3,7 @@ class Solution:
         res=0
 
         for i in accounts:
-            count=0
-            for j in i:
-                count+=j
-            res=max(res,count)
+            res=max(res,sum(i))
         return res
 
-
-
-        
         
