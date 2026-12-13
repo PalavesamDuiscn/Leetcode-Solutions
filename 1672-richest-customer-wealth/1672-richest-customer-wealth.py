@@ -6,7 +6,7 @@ class Solution:
             count=0
             for j in i:
                 count+=j
-                res=max(res,count)
+            res=max(res,count)
         return res
 
 
